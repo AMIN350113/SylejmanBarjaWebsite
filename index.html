@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avokat Sylejman Barja</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background: #0d0d0d;
+            color: #fff;
+        }
+
+        /* HEADER */
+        header {
+            padding: 25px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #000;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: #e0b35e;
+            border-radius: 6px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: 900;
+            font-size: 22px;
+            color: black;
+        }
+
+        .logo-text {
+            font-size: 26px;
+            font-weight: 800;
+            color: #e0b35e;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #ccc;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e0b35e;
+        }
+
+        /* HERO */
+        .hero {
+            display: flex;
+            padding: 100px 80px;
+            gap: 40px;
+            align-items: center;
+            background: linear-gradient(to right, #000, #1a1a1a);
+        }
+
+        .hero-text {
+            width: 50%;
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+            font-weight: 900;
+            color: #e0b35e;
+        }
+
+        .hero-text p {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #ccc;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            background: #e0b35e;
+            padding: 14px 38px;
+            border-radius: 5px;
+            color: #000;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        /* SIDE PHOTOS */
+        .side-photos {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 12%;
+        }
+
+        .side-photos img {
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+
+        .hero-side-img {
+            width: 40%;
+            border-radius: 12px;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 90px 80px;
+        }
+
+        .section h2 {
+            font-size: 36px;
+            color: #e0b35e;
+            margin-bottom: 40px;
+        }
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .service {
+            background: #111;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #222;
+        }
+
+        .service h3 {
+            color: #e0b35e;
+        }
+
+        .service p {
+            color: #ccc;
+            line-height: 1.7;
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .footer {
+            padding: 40px;
+            background: #000;
+            color: #888;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-icon">SB</div>
+        <div class="logo-text"> Avokat Sylejman Barja</div>
+    </div>
+    <nav>
+        <a href="#">Ballina</a>
+        <a href="#">Shërbimet</a>
+        <a href="#">Rreth Meje</a>
+        <a href="#">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <!-- NEW LEFT SIDE PHOTOS -->
+    <div class="side-photos">
+        <img src="https://images.unsplash.com/photo-1521790361551-3a89d7a3f8c1?auto=format&fit=crop&w=600&q=80">
+        <img src="https://images.unsplash.com/photo-1555374018-13a8994ab246?auto=format&fit=crop&w=600&q=80">
+        <img src="https://images.unsplash.com/photo-1604871000636-074fa4a9a54f?auto=format&fit=crop&w=600&q=80">
+    </div>
+
+    <div class="hero-text">
+        <h1>Mbrojtje Ligjore me Standard Profesional</h1>
+        <p>
+            Avokati Sylejman Barja ofron ekspertizë të lartë në çështje penale, civile dhe administrative.
+            Përkushtim, integritet dhe rezultate konkrete për çdo klient.
+        </p>
+        <a class="btn" href="tel:045883034">Telefononi: 045 883 034</a>
+    </div>
+
+    <!-- NEW HERO PHOTO -->
+    <img class="hero-side-img"
+         src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=900&q=80">
+</section>
+
+<section class="section">
+    <h2>Shërbimet Kryesore</h2>
+
+    <div class="services">
+        <div class="service">
+            <h3>Çështje Civile</h3>
+            <p>Prona, kontrata, borxhe, konteste dhe procedura të përgjithshme civile.</p>
+        </div>
+
+        <div class="service">
+            <h3>Çështje Penale</h3>
+            <p>Mbrojtje profesionale, përfaqësim në gjykatë dhe këshillim në raste të ndjeshme.</p>
+        </div>
+
+        <div class="service">
+            <h3>Administratë & Dokumentacion</h3>
+            <p>Apelime, parashtresa dhe procedura administrative të avancuara.</p>
+        </div>
+    </div>
+</section>
+
+
+<div class="footer">
+    © 2025 Avokat Sylejman Barja · Mitrovicë · 045 883 034
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
